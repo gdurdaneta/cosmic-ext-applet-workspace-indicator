@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Workspace Indicator
+Name[es]=Indicador de Workspaces
+Type=Application
+Exec=cosmic-ext-applet-workspace-indicator
+Terminal=false
+Categories=COSMIC;
+Keywords=Workspace;Indicator;Desktop;Virtual;
+Icon=preferences-desktop-workspaces-symbolic
+StartupNotify=true
+NoDisplay=true
+X-CosmicApplet=true
+X-HostWaylandDisplay=true
+X-OverflowPriority=5
